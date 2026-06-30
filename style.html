@@ -1,0 +1,571 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ===========================</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">   </span>Josh Abraham Portfolio</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">   </span>Modern Apple/Vercel Style</span></p>
+<p class="p2"><span class="s1">=========================== */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">*{</span></p>
+<p class="p2"><span class="s1">margin:0;</span></p>
+<p class="p2"><span class="s1">padding:0;</span></p>
+<p class="p2"><span class="s1">box-sizing:border-box;</span></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">html{</span></p>
+<p class="p2"><span class="s1">scroll-behavior:smooth;</span></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">body{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-family:'Inter',sans-serif;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:#f8fafc;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#111827;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">line-height:1.7;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Navigation ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">position:fixed;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">top:20px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">left:50%;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateX(-50%);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">width:90%;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">max-width:1200px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:16px 28px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">justify-content:space-between;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">align-items:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:rgba(255,255,255,.75);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">backdrop-filter:blur(20px);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border:1px solid rgba(255,255,255,.6);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-radius:18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">z-index:1000;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 15px 40px rgba(0,0,0,.08);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.logo{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:24px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:800;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar ul{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:28px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">list-style:none;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar a{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-decoration:none;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#374151;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:600;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transition:.25s;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar a:hover{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Hero ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">min-height:100vh;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">justify-content:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">align-items:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:120px 10% 80px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:</span></p>
+<p class="p2"><span class="s1">radial-gradient(circle at top right,#dbeafe 0%,transparent 35%),</span></p>
+<p class="p2"><span class="s1">radial-gradient(circle at bottom left,#eff6ff 0%,transparent 40%),</span></p>
+<p class="p2"><span class="s1">#f8fafc;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero-content{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">max-width:760px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">animation:fadeUp 1s ease;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.small-title{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">letter-spacing:3px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:14px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:700;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-bottom:15px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero h1{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:72px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:800;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">line-height:1.05;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-bottom:18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero h2{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:28px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:600;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#4b5563;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-bottom:30px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero-text{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:19px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#6b7280;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-bottom:45px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Buttons ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.buttons{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">justify-content:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">flex-wrap:wrap;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.btn{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:16px 30px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-radius:14px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-decoration:none;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:700;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transition:.3s;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.primary{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 15px 30px rgba(37,99,235,.25);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.primary:hover{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateY(-4px);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.secondary{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border:2px solid #2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.secondary:hover{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Sections ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">section{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:110px 10%;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.container{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">max-width:1150px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin:auto;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">section h2{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:42px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-bottom:45px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">section p{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#4b5563;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Skills ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.skills-grid{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-top:40px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:grid;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">grid-template-columns:repeat(auto-fit,minmax(180px,1fr));</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:22px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.skill-card{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:22px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-radius:18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:700;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 15px 30px rgba(0,0,0,.05);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transition:.3s;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.skill-card:hover{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateY(-8px);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 20px 45px rgba(37,99,235,.15);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Projects ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.project-grid{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-top:40px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:grid;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">grid-template-columns:repeat(auto-fit,minmax(300px,1fr));</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:30px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.project-card{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:34px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-radius:22px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 20px 45px rgba(0,0,0,.06);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transition:.35s;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.project-card:hover{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateY(-10px);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.project-card h3{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-bottom:18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:24px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#111827;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Timeline ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.timeline{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:flex;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">flex-direction:column;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:30px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-top:40px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.timeline-item{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:28px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-left:6px solid #2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-radius:16px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 15px 35px rgba(0,0,0,.05);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Contact ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">#contact{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.email-button{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">display:inline-block;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">margin-top:35px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:18px 36px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:#2563eb;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-decoration:none;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">border-radius:16px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-weight:700;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transition:.3s;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">box-shadow:0 15px 35px rgba(37,99,235,.25);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.email-button:hover{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateY(-5px);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Footer ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">footer{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:45px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">background:white;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">color:#6b7280;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Animation ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">@keyframes fadeUp{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">from{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">opacity:0;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateY(40px);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">to{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">opacity:1;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">transform:translateY(0);</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">/* ---------- Responsive ---------- */</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">@media(max-width:900px){</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero h1{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:54px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero h2{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:22px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding:14px 18px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar ul{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:16px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:14px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">section h2{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:34px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">@media(max-width:700px){</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">flex-direction:column;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">gap:15px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.navbar ul{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">flex-wrap:wrap;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">justify-content:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">padding-top:180px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero h1{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:42px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.hero-text{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">font-size:17px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.buttons{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">flex-direction:column;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">align-items:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">.btn{</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">width:250px;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">text-align:center;</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1">}</span></p>
+</body>
+</html>
